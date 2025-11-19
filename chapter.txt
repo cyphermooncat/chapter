@@ -1,0 +1,79 @@
+Mon nom est Chapter, gardien de l'histoire secrète des 2048 cypherdudes.
+Un jour, un oracle annonce une terrible nouvelle! Tous les cypherdudes périront, tous sauf un: l'élu! 
+
+2048->1024 Le Mint-out
+
+Les portes du salon de l'art numérique s'ouvrent et la foule des collectionneurs arrive devant le galerie de Félix.
+Le mint des 2048 cypherdudes va bientôt débuter dans un joyeux capharnaüm!
+Les dudes s'animent en boucle, encodent et décodent des messages entre eux, s'accaparent les noms les plus improbables du BIP-39.
+Quand soudain, le mint s'arrête, panique au salon! Les experts anaylsent la blockchain et la sentence tombe.
+Félix a par erreur fixé le MAX_SALE à 1024. Paix aux dudes ainsi non-mintés!  
+
+1024->512 le client mystérieux
+
+Le second jour du salon, un collectionneur avisé se présente avec enthousiasme, il demande à sweeper des dudes.
+Après quelques conseils, Félix le redirige vers le marché secondaire d'OpenSea où il constate que le floor monte en flèche.
+1eth, 2eth, ...10eth. Le richissime collectionneur souhaite effectivement en offrir une quantité faramineuse à sa grande tante bien aimée.
+Débutant dans l'art numérique, celle-ci se trompe en lui communiquant son adresse 0x...DeaD et les dudes disparaissent.  
+
+512->256 la dispersion
+
+Avant la fermeture du salon, Félix décide d'organiser une grande vente exclusive, à coup de marketing tappageur.
+Certains dudes sont vendus à un nouvel ATH de 100eth sur OpenSea, incroyable! Quand d'autres se dispersent dans des vaults de grand collectionneurs.
+Mais très rapidement la bulle NFT éclate et le marché s'éffondre, les collectionneurs sont contraints de vendre à perte, 
+De nombreux dudes sont perdus dans des phising scams, détruits par des célébrités, voire pire liquéfiés sous forme de tokens ERC20. 
+
+256->128 le rabbit hole
+
+Quelque année plus tard, Félix décide de modifier les smarts contract rendering, quel farceur!
+Un seul aspect visuel des dudes est modifié, là où la singularité est manifeste, le rabbit hole. 
+Un premier dude se jette litérallement dans ce trou noir numérique d'où aucun pixel ne revient. Puis deux, puis trois, la spirale est infernale!
+Un grand nombre de dudes disparait dans un silence cosmique implacable, laissant les autres bien perplexes.
+
+128->64 vitalik et les mooncats
+
+Vitalik Buterin, le créateur d'ethereum, rencontre un jour Félix à une soirée karaoké. 
+Ils lui fait part de son nouvel enthousiasme concernant l'art numérique onchain et lui fait une révélation. Ses dudes préférés sont ceux avec le body MoonCat! 
+Il convainct la core team de forker la blockchain pour ne garder que les dudes les plus jolis et actifs sur le réseau.
+Les autres disparaissent dans une version vouée à l'abandon, perdue dans l’éther.
+
+64->32 les vilains larvalabs
+
+Un duo nommé LarvaLabs arrive, connu pour leur arrogance légendaire. 
+Après avoir stipulé que les punks sont les premiers NFTs, ils récidivent en affirmant haut et fort que les dudes seront les derniers.
+Ainsi toutes personnes en possession de dudes doit les brûler. De ce fait malheureux, un certain nombres de dudes finissent aux oubliettes.
+
+32->16 le bug de l'an 2026
+
+Le 1er janvier 2026, lors du passage au block 33818499, tous les noeuds ethereum se mettent à bugger!  
+Un repos github a été compromis et entraîne de mauvais calculs dans les noeuds. Ils confirment des transaction falacieuses. Ethereum est en péril!
+Certains experts essayent de corriger le bug mais en vain, de multiples ERC-721 dont des dudes sont irrémédiablement effacés.
+Il étaient pourtant imbatables en calcul jusque là. Pas de chance!
+
+16->8 le procès Xcopy
+
+Un beau matin, l'artiste XCopy se réveille et découvre l'utilisation de son œuvre MaxPain au sein de la collection des dudes.
+Félix fait preuve de diplomatie et propose de lui céder quelques dudes pour apaiser son ire.
+XCopy accepte mais décide de burner de rage tous les dudes offerts dans un petit feu numérique vengeur. Quel malotru !
+
+8->4 Le phishing présidentiel
+
+En 2036, les cypherdudes deviennent l'icône de l'art onchain et attirent maintenant les milliardaires, les grandes entreprises et les institutions. 
+Donal Trump est président des états unis pour la 3ème fois, et également le plus grand propriétaires avec 4 dudes. Vladimir Putin n'en a que 2! Elon Musk 1, un Anonyme 1.  
+Une nouvelle guerre froide se prépare! Pour éviter cela, Trump décide donner ses dudes à Putin qui croyant une arnaque les burne en retour!
+Néanmoins, Trump rachète un dude à Elon Musk pour sauver le $DOGE.
+
+4->2 Les derniers ordinals
+
+Satoshi vend tous ses bitcoins pour acquérir les deux Dudes de Putin, persuadé qu’ils sont le summum de l’art numérique onchain.
+Ils se retrouvent bien à l’abri dans un wallet compatible Ordinals, mais le destin tourne: Ordinals est éradiqué du protocol par les bitcoins maxis.
+Il ne reste donc que deux dudes, reposant dans deux précieux portefeuilles.
+
+2->1 L’ultime Chapter LSB
+
+Le dude d'Elon Musk et celui de l'anonyme sont maintenant les deux derniers, face à face, mais un seul survivra!
+Elon Musk propose une somme de 0.0001eth à l'anonyme pour lui acheter la victoire. Elon avide de pouvoir ne recule vraiment devant aucune perfidie...
+L'anonyme accepte et le transfert d'eth se déroule parfaitement. Rusé, l'anonyme utilise l'eth et la capacité spéciale LSB des cypherdudes pour se transformer en dudette.
+Etant l'avenir du cryptoart, la femme, nommée Chapter, devient l'élue!
+
+Ainsi voilà comment, par moi même, l'histoire secrète des 2048 dudes vous est contée <3.  

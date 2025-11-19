@@ -1,0 +1,105 @@
+Mon nom est Chapter, gardien de l’histoire secrète des 2048 Cypherdudes.
+Un jour, un oracle proclama une nouvelle terrifiante : tous les cypherdudes disparaîtraient… tous, sauf un. L’Élu.
+
+//2048 → 1024 — Le Mint-Out
+
+Les portes du Salon d’Art Numérique s’ouvrirent dans un vacarme, et une foule tonitruante de collectionneurs se pressa devant la galerie de Félix.
+Le mint des 2048 Cypherdudes allait commencer dans un joyeux capharnaüm.
+Les Dudes étincellaient de leur art onchain, ils s’agitaient en boucle, encodaient et décodaient des messages, fiers de leurs noms extraits du BIP-39.
+
+Puis soudain, le mint s’arrêta net. Panique générale.
+Les experts plongèrent dans le registre blockchain pour comprendre et, l’air grave, rendirent leur verdict : Félix avait fixé par erreur le MAX_SALE à 1024. Quel bougre!
+Ainsi périt la moitié des Dudes… jamais mintés, jamais nés.
+
+//1024 → 512 — Le Client Mystérieux
+
+Le deuxième jour, un collectionneur avisé arriva, enthousiaste, bien décidé à sweeper toute la galerie entière.
+Après quelques conseils, Félix le redirigea astucieusement vers le marché secondaire d’OpenSea où le floor explosait :
+1 ETH, 2 ETH… 10 ETH !
+
+Le richissime collectionneur voulait offrir une quantité faramineuse de Dudes à sa grande tante adorée.
+Hélas, débutante en art numérique, celle-ci lui transmit par erreur l'adresse 0x00...dEaD. 
+Les Dudes envoyés s’y perdirent aussitôt, engloutis dans le néant.
+
+//512 → 256 — La Dispersion
+
+À la veille de la fermeture du salon, Félix, galvanisé par l’afflux des ventes se laissa emporter par un enthousiasme débridée. 
+Il mobilisa une armée d’agents IA pour décupler le marketing, sollicita son réseau de jeunes milliardaires de la Gen-Z et inonda frénétiquement @Cypherdudes sur Twitter.
+Certains Dudes furent ainsi vendus à un nouvel ATH de 100 ETH sur OpenSea, incroyable!
+D’autres se dispersèrent dans les vaults de grands collectionneurs.
+
+Mais la bulle cryptoart éclata brutalement, et le marché s’effondra.
+Contraints de vendre à perte, nombre de collectionneurs abandonnèrent leurs précieux Dudes.
+Beaucoup disparurent dans des phishing scams, certaines seed phrases furent détruites, et pire encore : des Dudes furent littéralement liquéfiés en tokens ERC-20.
+
+//256 → 128 — Les transformistes
+
+Quelques années plus tard, Félix décida de modifier les smart contracts de rendu, quel farceur!
+Certains aspects visuels fûrent changés, le Dude qui sautait dans le Rabbit Hole disparaissait désormais sans jamais revenir.
+De même, le Backdoor Dude resta coincé derrière la porte, le Dude going to zero perdit définitivement la tête et le rugged Dude ne se relèverait jamais.
+
+Une multitude de Dudes disparut ainsi dans un silence stéganographique, laissant les survivants profondément perplexes.
+
+//128 → 64 — Vitalik et les MoonCats
+
+Un soir, lors d’un karaoké à Tokyo, Félix rencontra Vitalik Buterin.
+Ils discutèrent art onchain, et Vitalik avoua son faible pour les Dudes ayant les attributs Layer1 MoonCat ainsi que Layer2 Gas Wars.
+
+Convaincu par la renaissance numérique, Vitalik persuada la core team de forker la blockchain pour ne conserver que les Dudes les plus “pixel perfect”.
+Les autres furent relégués dans une version abandonnée, perdue quelque part dans l’éther éternel.
+
+//64 → 32 — Les Vilains LarvaLabs
+
+Arriva alors un duo tristement célèbre pour son arrogance : les LarvaLabs.
+Après avoir falacieusement proclamé que les Punks étaient les premiers NFTs, ils affirmèrent désormais que les Dudes seraient les derniers.
+
+Selon eux, quiconque en possédait devait les brûler immédiatement.
+Par ce funeste décret, un grand nombre de Dudes finirent aux oubliettes.
+
+//32 → 16 — Le Bug de l’An 2051
+
+Le 1er janvier 2051, 11111111111 en binaire, les ordinateurs se mirent à buguer. Il y avait définivement trop de 1.
+Les nœuds ethereum commençaient à valider des transactions frauduleuses, comme celle de 1000eth vers 0xf6a627baB82d60d2b0785A642aA71627510f3C31! Ethereum était en péril!!! 
+
+Les lead développeurs tentèrent par tous les moyens de rollbacker, mais en vain : des millions de tokens et nfts, dont plusieurs Dudes, furent irrémédiablement effacés.
+Ils étaient pourtant imbattables en calcul jusque-là. Quelle malchance…
+
+//16 → 8 — Le Procès XCopy
+
+Un matin, l’artiste XCopy découvrit que son œuvre Max Pain avait été utilisée dans la collection des Dudes. Par deux fois en plus, sur les Layer2 et 3, c'en était trop !
+Félix, diplomate, tenta d’apaiser la situation en lui offrant quelques pièces les plus rares.
+
+XCopy accepta… pour mieux les burner dans un petit feu numérique vengeur. Quel malotru !
+
+//8 → 4 — Le Phishing Présidentiel
+
+Enfin, en l'an 2099, les Cypherdudes devinrent l’icône absolue de l’art onchain, attirant milliardaires, entreprises et institutions.
+Barron William Trump, illustre descendant de Donald Trump, devint le nouveau président des États-Unis, il est alors le plus grand collectionneur avec quatre Dudes.
+Boris Vladimirovitch Putinov lui n'en possédait que deux. Le fils d'Elon Musk aka X Æ A-XII pointait à un seul dude et un banal Anonyme possédait le dernier.
+
+Lorsqu'une troisième guerre froide éclata.
+Pour apaiser les tensions, Barron William Trump décida d’offrir ses quatres Dudes à Boris Vladimirovitch Putinov qui, persuadé d’un phishing, les brûla aussitôt !
+
+Barron William Trump, obstiné, racheta un Dude à X Æ A-XII qui s'en servit pour enfin pumper le “$DOGE to the mooon”.
+
+//4 → 2 — Les Derniers Ordinals
+
+Satoshi, immortel, dans un geste que nul n’avait anticipé, vendit tous ses bitcoins pour acquérir les deux Dudes restants de Boris Vladimirovitch Putinov.
+Persuadé qu’ils représentaient le sommet absolu de l’art numérique onchain, il les rangea dans un wallet compatible Ordinals.
+
+Mais le destin frappa encore : les bitcoin-maxis éradiquèrent Ordinals du protocole.
+Il ne resta alors que deux Dudes, ...
+
+//2 → 1 — L’Ultime Chapter LSB
+
+Le Dude d’X Æ A-XII et celui de l’Anonyme étaient désormais les deux derniers, face à face.
+Mais un seul survivrait.
+
+X Æ A-XII proposa 0.0001 ETH à l’Anonyme pour acheter la victoire. Avidité et perfidie, comme son père Elon Musk, encore et toujours !
+Ce dernier accepta et la transaction se déroula parfaitement.
+
+Car rusé, l'Anonyme avait un plan. Il utilisa le peu d'ETH pour activer la capacité spéciale LSB des Cypherdudes et se transformer… en Dudette 01->00.
+La femme étant l’avenir du crypto-art, elle devint l’Élue et révela son nom “Chapter”.
+
+Ainsi se conclut, par ma propre voix, l’histoire secrète des 2048 Dudes.
+♥
